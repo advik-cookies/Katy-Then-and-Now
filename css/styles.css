@@ -169,7 +169,8 @@ nav {
 }
 
 .page-content {
-  max-width: 960px;
+  max-width: 1200px;
+  width: 100%;
   margin: 0 auto;
   padding: 48px 28px 80px;
 }
@@ -494,7 +495,7 @@ nav {
 .carousel-outer {
   position: relative;
   width: 100%;
-  max-width: 900px;
+  max-width: 1200px;
   margin: 20px auto;
   overflow: visible;
 }
@@ -590,7 +591,7 @@ nav {
 /* 11. Timelines */
 
 .timeline {
-  max-width: 800px;
+  max-width: 1200px;
   margin: auto;
   border-left: 3px solid var(--brown-mid);
   padding-left: 24px;
@@ -877,5 +878,17 @@ nav {
     max-height: 420px;
     object-fit: contain;
     background-color: #000;
+  }
+}
+
+@media (max-width: 600px) {
+  .chart-container {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    height: 320px;
+    padding: 0;
+    margin-bottom: 0 auto 20px;
+    box-sizing: border-box;
   }
 }
