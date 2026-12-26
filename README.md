@@ -7,7 +7,7 @@
 
 ## About the Project
 
-**Katy — Then and Now** is an interactive educational website dedicated to preserving and sharing the rich history of Katy, Texas. As one of the fastest-growing cities in the United States, Katy is home to a rapidly increasing number of residents who may be unfamiliar with its deep roots. This project was created to bridge that gap — honoring the past while celebrating the city's growth.
+**Katy - Then and Now** is an interactive educational website dedicated to preserving and sharing the rich history of Katy, Texas. Katy is home to a rapidly increasing number of residents who may be unfamiliar with its deep roots. This project was created to bridge that gap, honoring the past while celebrating the city's growth.
 
 From its origins as a quiet railroad town known as "Cane Island" to its rise as one of Texas's most vibrant and international cities, this website documents Katy's transformation through photographs, maps, timelines, and stories passed down through generations.
 
@@ -17,13 +17,13 @@ From its origins as a quiet railroad town known as "Cane Island" to its rise as 
 
 ## Features
 
-- **Before & After Sliders** — Drag an interactive gold slider to compare historic and modern photographs of iconic Katy locations side by side
-- **Image Carousels** — Browse collections of historical and modern photographs across multiple topics
-- **Interactive Maps** — Explore historical map overlays of Katy's roads, zoning, and landmarks using Leaflet.js with adjustable opacity controls
-- **Timelines** — Follow the chronological story of Katy's land use and rice farming history
+- **Before & After Sliders** - Drag an interactive gold slider to compare historic and modern photographs of iconic Katy locations side by side
+- **Image Carousels** - Browse collections of historical and modern photographs across multiple topics
+- **Interactive Maps** - Explore historical map overlays of Katy's roads, zoning, and landmarks using Leaflet.js with adjustable opacity controls
+- **Timelines** - Follow the chronological story of Katy's land use and rice farming history
 - **Population Graph** - Shows Katy's population over time
-- **Popup Animals** — A fun hover feature designed to engage younger audiences as they explore the site
-- **Fully Responsive** — Works on desktop, tablet, and mobile with a hamburger navigation menu for small screens
+- **Popup Animals** - A fun hover feature designed to engage younger audiences as they explore the site
+- **Fully Responsive** - Works on desktop, tablet, and mobile with a hamburger navigation menu for small screens
 
 ---
 
@@ -43,7 +43,7 @@ From its origins as a quiet railroad town known as "Cane Island" to its rise as 
 ## Project Structure
 
 ```
-katy-site/
+Katy-Then-Now/
 ├── index.html                      # Introduction page
 ├── photo-archives.html             # Photo Archives page
 ├── land-use-transformations.html   # Land Use Transformations page
